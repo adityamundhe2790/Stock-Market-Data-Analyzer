@@ -1,0 +1,2 @@
+Stock Analysis Report for AAPL
+Volatility: 0.017067302003146243
